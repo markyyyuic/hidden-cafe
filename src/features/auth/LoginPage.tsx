@@ -43,7 +43,7 @@ export default function LoginPage() {
       <div className="w-full max-w-[420px]">
         <div className="mb-7 text-center">
           <img src="/hidden-cafe.jpg" alt="Hidden Cafe · Alfresco by the Road" className="mx-auto size-28 rounded-2xl bg-white object-contain shadow-sm" />
-          <h1 className="mt-4 text-2xl font-bold text-[#342f2a]">Hidden Cafe | Alfresco by the Road</h1>
+          <h1 className="mt-4 text-2xl font-bold text-[#342f2a]">Hidden Cafe || Alfresco by the Road</h1>
           <p className="mt-1 text-sm text-[#827a71]">PoS</p>
         </div>
         <Card className="p-6 sm:p-8">
