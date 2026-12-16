@@ -366,6 +366,7 @@ export default function TransactionDetailsPage() {
           </div>
           <div className="receipt-print mx-auto max-w-sm">
             <header className="border-b border-dashed border-border pb-4 text-center">
+              <img src="/hidden-cafe.jpg" alt="Hidden Cafe · Alfresco by the Road" className="mx-auto mb-2 h-20 w-20 object-contain" />
               <h1 className="text-xl font-bold">{receipt.shopName || 'Hidden Cafe'}</h1>
               <p className="mt-1 text-xs text-muted-foreground">Alfresco by the Road</p>
               {receipt.receiptHeader && <p className="mt-2 text-sm">{receipt.receiptHeader}</p>}

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./public/hidden-cafe.jpg" alt="Hidden Cafe · Alfresco by the Road" width="160" />
+
 # Hidden Cafe POS
 
 **A branch-aware point-of-sale and shop operations system for Hidden Cafe · Alfresco by the Road**
@@ -56,6 +58,12 @@ Transaction details preserve the original order, product, option, price, cashier
 - Refund activity is retained in transaction history and the system audit log.
 
 Refunds require an active connection and are not queued offline.
+
+### Staff invitations
+
+Developer-issued employee invitations use the branded HTML template at [`supabase/templates/invite.html`](./supabase/templates/invite.html). It retains Supabase's `{{ .ConfirmationURL }}` action link and the existing `/complete-invite` redirect, so invitation tokens and password setup continue through the existing Auth flow.
+
+The logo loads from `{{ .SiteURL }}/hidden-cafe.jpg`. For a hosted Supabase project, set the Auth **Site URL** to the public application origin and copy the subject and HTML from this template into **Authentication → Email Templates → Invite user**. Keep the official logo available at `/hidden-cafe.jpg` on that public site. The `supabase/config.toml` template setting applies to local Supabase CLI development.
 
 ### Reports
 

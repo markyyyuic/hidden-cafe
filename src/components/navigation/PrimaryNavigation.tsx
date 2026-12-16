@@ -2,7 +2,6 @@ import {
   BarChart3,
   Boxes,
   ClipboardList,
-  Coffee,
   LayoutDashboard,
   Package,
   ScrollText,
@@ -47,9 +46,7 @@ export default function PrimaryNavigation({
   return (
     <aside className="flex h-full w-64 shrink-0 flex-col border-r border-sidebar-border bg-sidebar">
       <div className="flex h-[72px] items-center gap-3 border-b border-sidebar-border px-5">
-        <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#65452f] text-white">
-          <Coffee size={21} aria-hidden="true" />
-        </span>
+        <img src="/hidden-cafe.jpg" alt="" className="h-10 w-10 shrink-0 rounded-xl bg-white object-contain" />
         <div>
           <p className="font-bold leading-tight text-sidebar-foreground">Hidden Cafe</p>
           <p className="mt-1 text-[11px] text-muted-foreground">Alfresco by the Road</p>

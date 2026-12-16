@@ -1,4 +1,3 @@
-import { Coffee } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { Navigate, useLocation } from 'react-router-dom'
 import FormField from '@/components/shared/FormField'
@@ -43,11 +42,9 @@ export default function LoginPage() {
     <main className="grid min-h-screen place-items-center bg-[#f7f6f3] px-4 py-10">
       <div className="w-full max-w-[420px]">
         <div className="mb-7 text-center">
-          <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-[#65452f] text-white shadow-sm">
-            <Coffee size={27} />
-          </span>
+          <img src="/hidden-cafe.jpg" alt="Hidden Cafe · Alfresco by the Road" className="mx-auto size-28 rounded-2xl bg-white object-contain shadow-sm" />
           <h1 className="mt-4 text-2xl font-bold text-[#342f2a]">Hidden Cafe | Alfresco by the Road</h1>
-          <p className="mt-1 text-sm text-[#827a71]">Hidden Cafe PoS</p>
+          <p className="mt-1 text-sm text-[#827a71]">PoS</p>
         </div>
         <Card className="p-6 sm:p-8">
           <h2 className="text-lg font-semibold text-[#342f2a]">Welcome back</h2>
@@ -82,10 +79,10 @@ export default function LoginPage() {
           {!accountNeedsProvisioning && !profileLoadFailed && status !== 'unconfigured' && (
             <form className="mt-6 grid gap-4" onSubmit={handleSubmit}>
               <FormField label="Email address">
-                {(id) => <Input id={id} type="email" value={email} onChange={(event) => setEmail(event.currentTarget.value)} placeholder="you@coffeeshop.com" autoComplete="email" required disabled={submitting} />}
+                {(id) => <Input id={id} type="email" value={email} onChange={(event) => setEmail(event.currentTarget.value)} placeholder="Email" autoComplete="email" required disabled={submitting} />}
               </FormField>
               <FormField label="Password">
-                {(id) => <Input id={id} type="password" value={password} onChange={(event) => setPassword(event.currentTarget.value)} placeholder="Enter your password" autoComplete="current-password" required disabled={submitting} />}
+                {(id) => <Input id={id} type="password" value={password} onChange={(event) => setPassword(event.currentTarget.value)} placeholder="Password" autoComplete="current-password" required disabled={submitting} />}
               </FormField>
               {status === 'error' && !user && authError && (
                 <p role="alert" className="text-sm text-destructive">{authError}</p>
@@ -96,7 +93,7 @@ export default function LoginPage() {
             </form>
           )}
         </Card>
-        <p className="mt-5 text-center text-xs text-[#a39b92]">Alfresco by the road · v{__APP_VERSION__}</p>
+        <p className="mt-5 text-center text-xs text-[#a39b92]">System Version {__APP_VERSION__}</p>
       </div>
     </main>
   )

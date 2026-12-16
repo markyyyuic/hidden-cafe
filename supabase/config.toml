@@ -1,2 +1,6 @@
+[auth.email.template.invite]
+subject = "You're invited to join Hidden Cafe POS"
+content_path = "./supabase/templates/invite.html"
+
 [functions.manage-accounts]
 verify_jwt = true
