@@ -132,6 +132,8 @@ VITE_SUPABASE_PUBLISHABLE_KEY=YOUR_SUPABASE_PUBLISHABLE_KEY
 
 Use the publishable key intended for browser clients. Never put a Supabase service-role key in `.env.local`, any `VITE_*` variable, source code, or a commit.
 
+For Vercel, add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` under Project Settings > Environment Variables for each deployment environment you use. Set the URL to the Supabase project URL in the form `https://YOUR_PROJECT_REF.supabase.co` (not the Supabase dashboard URL), then redeploy so Vite includes the values in the production build. These settings are separate from `.env.local`.
+
 Start the development server:
 
 ```powershell
@@ -139,6 +141,8 @@ npm run dev
 ```
 
 The local invitation callback URL is `http://localhost:5173/complete-invite`. In Supabase Dashboard > Authentication > URL Configuration, set the Site URL to your production Vercel URL and add `https://YOUR_VERCEL_DOMAIN/complete-invite` to the redirect URL allowlist. Add the localhost callback for local development. If you use Vercel preview deployments, add the preview callback URLs you intend to use as well.
+
+The Vercel rewrite in [`vercel.json`](./vercel.json) serves the SPA entry point for application routes, so direct navigation and page reloads continue to work with React Router.
 
 ### Database and account setup
 
