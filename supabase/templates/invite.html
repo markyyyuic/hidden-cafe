@@ -4,9 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="x-apple-disable-message-reformatting" />
-    <title>You're invited to Hidden Cafe POS</title>
+    <title>Your Hidden Cafe invitation</title>
     <style>
       @media only screen and (max-width: 600px) {
+        .email-shell {
+          padding: 18px 10px !important;
+        }
+
         .email-card {
           width: 100% !important;
         }
@@ -15,79 +19,101 @@
           padding-left: 24px !important;
           padding-right: 24px !important;
         }
+
+        .email-heading {
+          font-size: 32px !important;
+        }
       }
     </style>
   </head>
-  <body style="margin: 0; padding: 0; background-color: #f4f1ed; color: #34251d; font-family: Arial, Helvetica, sans-serif;">
+  <body style="margin: 0; padding: 0; background-color: #f3efe9; color: #34251d; font-family: Arial, Helvetica, sans-serif;">
     <div style="display: none; max-height: 0; overflow: hidden; opacity: 0; color: transparent;">
-      You've been invited to join Hidden Cafe POS. Accept your invitation and set up your staff account.
+      Your invitation to Hidden Cafe is ready. Set your password and join the team.
     </div>
-    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#f4f1ed" style="width: 100%; background-color: #f4f1ed;">
+    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#f3efe9" style="width: 100%; background-color: #f3efe9;">
       <tr>
-        <td align="center" style="padding: 36px 14px;">
-          <table role="presentation" class="email-card" width="600" border="0" cellpadding="0" cellspacing="0" style="width: 100%; max-width: 600px; border: 1px solid #e8dfd5; border-radius: 16px; overflow: hidden; background-color: #ffffff;">
+        <td class="email-shell" align="center" style="padding: 42px 18px;">
+          <table role="presentation" class="email-card" width="620" border="0" cellpadding="0" cellspacing="0" style="width: 100%; max-width: 620px; overflow: hidden; border: 1px solid #e8dfd5; border-radius: 18px; background-color: #ffffff; box-shadow: 0 12px 36px rgba(52, 37, 29, 0.08);">
             <tr>
-              <td align="center" bgcolor="#65452f" style="padding: 30px 24px 26px; background-color: #65452f;">
+              <td align="center" bgcolor="#3f3028" style="padding: 30px 24px 28px; background-color: #3f3028; border-bottom: 4px solid #c69a62;">
                 <img
                   src="{{ .SiteURL }}/hidden-cafe.jpg"
-                  width="116"
-                  height="116"
-                  alt="Hidden Cafe · Alfresco by the Road"
-                  style="display: block; width: 116px; height: 116px; border: 0; border-radius: 12px; background-color: #ffffff;"
+                  width="76"
+                  height="76"
+                  alt="Hidden Cafe"
+                  style="display: block; width: 76px; height: 76px; border: 3px solid #e8d6bb; border-radius: 16px; background-color: #ffffff; object-fit: cover;"
                 />
-                <p style="margin: 16px 0 0; color: #f8f2e9; font-size: 12px; font-weight: bold; letter-spacing: 2px; line-height: 18px; text-transform: uppercase;">
-                  Hidden Cafe POS
+                <p style="margin: 14px 0 0; color: #fffaf3; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 27px; letter-spacing: 0.4px;">
+                  Hidden Cafe
                 </p>
-                <p style="margin: 4px 0 0; color: #ead9c5; font-size: 13px; line-height: 20px;">
+                <p style="margin: 3px 0 0; color: #d7c2a8; font-size: 10px; font-weight: bold; line-height: 16px; letter-spacing: 2.2px; text-transform: uppercase;">
                   Alfresco by the Road
                 </p>
               </td>
             </tr>
             <tr>
-              <td class="email-padding" style="padding: 38px 48px 20px;">
-                <p style="margin: 0 0 10px; color: #8b674c; font-size: 12px; font-weight: bold; letter-spacing: 1.4px; line-height: 18px; text-transform: uppercase;">
-                  Staff account invitation
+              <td class="email-padding" style="padding: 42px 56px 10px;">
+                <p style="margin: 0 0 14px; color: #9a7046; font-size: 11px; font-weight: bold; line-height: 17px; letter-spacing: 2px; text-transform: uppercase;">
+                  A place on the team
                 </p>
-                <h1 style="margin: 0; color: #34251d; font-family: Georgia, 'Times New Roman', serif; font-size: 28px; font-weight: normal; line-height: 1.25;">
-                  You're invited to join us
+                <h1 class="email-heading" style="margin: 0; color: #34251d; font-family: Georgia, 'Times New Roman', serif; font-size: 36px; font-weight: normal; line-height: 1.18;">
+                  You're invited.
                 </h1>
-                <p style="margin: 22px 0 0; color: #57483d; font-size: 16px; line-height: 26px;">
-                  Hello,
+                <p style="margin: 19px 0 0; color: #66564a; font-size: 16px; line-height: 27px;">
+                  A warm welcome from all of us at Hidden Cafe. An administrator has invited you to join the staff workspace.
                 </p>
-                <p style="margin: 12px 0 0; color: #57483d; font-size: 16px; line-height: 26px;">
-                  A Hidden Cafe administrator has invited you to join the staff workspace. Accept the invitation below to set your password and get started.
+                <p style="margin: 10px 0 0; color: #66564a; font-size: 16px; line-height: 27px;">
+                  Accept your invitation to create a password and get started.
                 </p>
               </td>
             </tr>
             <tr>
-              <td align="center" class="email-padding" style="padding: 12px 48px 26px;">
-                <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+              <td class="email-padding" style="padding: 22px 56px 8px;">
+                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#faf7f2" style="width: 100%; border: 1px solid #eee5da; border-radius: 12px; background-color: #faf7f2;">
                   <tr>
-                    <td align="center" bgcolor="#65452f" style="border-radius: 8px; background-color: #65452f;">
-                      <a
-                        href="{{ .ConfirmationURL }}"
-                        target="_blank"
-                        style="display: inline-block; padding: 15px 30px; border: 1px solid #65452f; border-radius: 8px; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: bold; line-height: 20px; text-align: center; text-decoration: none;"
-                      >Accept Invitation</a>
+                    <td style="padding: 17px 20px;">
+                      <p style="margin: 0; color: #9a7046; font-size: 10px; font-weight: bold; line-height: 16px; letter-spacing: 1.5px; text-transform: uppercase;">
+                        Invitation for
+                      </p>
+                      <p style="margin: 5px 0 0; color: #45352b; font-size: 15px; font-weight: bold; line-height: 22px; word-break: break-word;">
+                        {{ .Email }}
+                      </p>
                     </td>
                   </tr>
                 </table>
-                <p style="margin: 20px 0 0; color: #796c61; font-size: 13px; line-height: 21px;">
-                  This invitation was sent to <strong style="color: #57483d;">{{ .Email }}</strong>.
+              </td>
+            </tr>
+            <tr>
+              <td align="center" class="email-padding" style="padding: 26px 56px 22px;">
+                <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td align="center" bgcolor="#765238" style="border-radius: 8px; background-color: #765238;">
+                      <a
+                        href="{{ .ConfirmationURL }}"
+                        target="_blank"
+                        style="display: inline-block; padding: 16px 34px; border: 1px solid #765238; border-radius: 8px; color: #ffffff; font-size: 15px; font-weight: bold; line-height: 20px; text-align: center; text-decoration: none;"
+                      >Accept your invitation</a>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin: 16px 0 0; color: #8a7b6e; font-size: 12px; line-height: 19px;">
+                  It only takes a moment to set up your account.
                 </p>
               </td>
             </tr>
             <tr>
-              <td class="email-padding" style="padding: 0 48px 32px;">
+              <td class="email-padding" style="padding: 0 56px 34px;">
                 <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
                   <tr>
                     <td style="border-top: 1px solid #eee8e2; padding-top: 22px;">
                       <p style="margin: 0; color: #796c61; font-size: 13px; line-height: 21px;">
-                        If the button doesn't open, copy this link into your browser:
-                        <a href="{{ .ConfirmationURL }}" target="_blank" style="color: #65452f; text-decoration: underline;">Open your invitation</a>
+                        Button not opening? Copy and paste this link into your browser:
                       </p>
-                      <p style="margin: 14px 0 0; color: #796c61; font-size: 13px; line-height: 21px;">
-                        If you weren't expecting this invitation, you can ignore this email or contact your shop administrator. The invitation link may expire; ask your administrator to send a new one if needed.
+                      <p style="margin: 8px 0 0; font-size: 12px; line-height: 19px; overflow-wrap: anywhere; word-break: break-all;">
+                        <a href="{{ .ConfirmationURL }}" target="_blank" style="color: #765238; text-decoration: underline;">{{ .ConfirmationURL }}</a>
+                      </p>
+                      <p style="margin: 20px 0 0; color: #796c61; font-size: 12px; line-height: 20px;">
+                        If you weren't expecting this invitation, you can safely ignore this email. For your security, don't forward or share your invitation link. If it expires, ask your administrator to send a new one.
                       </p>
                     </td>
                   </tr>
@@ -95,18 +121,18 @@
               </td>
             </tr>
             <tr>
-              <td align="center" bgcolor="#f8f5f1" style="padding: 22px 24px; background-color: #f8f5f1;">
-                <p style="margin: 0; color: #65452f; font-size: 13px; font-weight: bold; line-height: 20px;">
-                  Hidden Cafe · Alfresco by the Road
+              <td align="center" bgcolor="#f8f5f1" style="padding: 21px 24px; background-color: #f8f5f1; border-top: 1px solid #eee8e2;">
+                <p style="margin: 0; color: #65452f; font-family: Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 21px;">
+                  We're glad you're joining us.
                 </p>
-                <p style="margin: 5px 0 0; color: #8b8178; font-size: 11px; line-height: 18px;">
-                  A secure staff invitation from Hidden Cafe POS
+                <p style="margin: 5px 0 0; color: #96897d; font-size: 11px; line-height: 17px;">
+                  Hidden Cafe POS - Alfresco by the Road
                 </p>
               </td>
             </tr>
           </table>
-          <p style="margin: 18px 0 0; color: #9a9188; font-size: 11px; line-height: 17px; text-align: center;">
-            Please do not share your invitation link with anyone.
+          <p style="margin: 18px 0 0; color: #a1978d; font-size: 11px; line-height: 17px; text-align: center;">
+            A secure staff invitation from Hidden Cafe
           </p>
         </td>
       </tr>

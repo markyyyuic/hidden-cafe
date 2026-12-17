@@ -1,5 +1,5 @@
 [auth.email.template.invite]
-subject = "You're invited to join Hidden Cafe POS"
+subject = "A warm welcome to the Hidden Cafe team"
 content_path = "./supabase/templates/invite.html"
 
 [functions.manage-accounts]
