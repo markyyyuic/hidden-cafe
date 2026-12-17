@@ -138,7 +138,7 @@ Start the development server:
 npm run dev
 ```
 
-The local invitation callback URL is `http://localhost:5173/complete-invite`. Add the corresponding local and production callback URLs to the Supabase Auth redirect allowlist.
+The local invitation callback URL is `http://localhost:5173/complete-invite`. In Supabase Dashboard > Authentication > URL Configuration, set the Site URL to your production Vercel URL and add `https://YOUR_VERCEL_DOMAIN/complete-invite` to the redirect URL allowlist. Add the localhost callback for local development. If you use Vercel preview deployments, add the preview callback URLs you intend to use as well.
 
 ### Database and account setup
 
@@ -150,13 +150,21 @@ supabase db push
 supabase functions deploy manage-accounts
 ```
 
-The function requires JWT verification and performs its own Developer authorization checks. Provision the initial Developer account once from a trusted local shell. Supply `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, and `DEVELOPER_EMAIL` as process environment variables, then run:
+The function requires JWT verification and performs its own Developer authorization checks. Set `APP_ORIGIN` in the Supabase Edge Function environment to your canonical production origin so staff invitations always redirect to the deployed app:
+
+```powershell
+supabase secrets set APP_ORIGIN=https://YOUR_VERCEL_DOMAIN
+```
+
+The function falls back to the request origin when `APP_ORIGIN` is not set, which is useful for local development. Provision the initial Developer account once from a trusted local shell. Supply `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `DEVELOPER_EMAIL`, and `APP_ORIGIN` as process environment variables, then run:
 
 ```powershell
 npm run provision:developer
 ```
 
-Optionally set `APP_ORIGIN` to the application's public origin; it defaults to `http://localhost:5173`. Keep the service-role key in a trusted shell or secret manager only. The invited Developer completes setup from the invitation email; Staff Management can then create the initial Manager and invite other employees.
+For local Developer provisioning, set `APP_ORIGIN=http://localhost:5173`; for production, set it to the Vercel origin. Keep the service-role key in a trusted shell or secret manager only. The invited Developer completes setup from the invitation email; Staff Management can then create the initial Manager and invite other employees.
+
+The app automatically signs users out one hour after sign-in, including after a page reload. For server-enforced maximum session lifetime, configure **Time-box user sessions** to one hour in Supabase Dashboard > Authentication > Sessions; Supabase makes this setting available on Pro plans and above.
 
 ### Database migrations
 

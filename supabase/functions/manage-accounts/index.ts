@@ -93,7 +93,7 @@ function jsonResponse(body: unknown, status = 200): Response {
 }
 
 function getRedirectTo(request: Request): string {
-  const origin = request.headers.get("origin")
+  const origin = Deno.env.get("APP_ORIGIN")?.trim() || request.headers.get("origin")
   if (!origin) throw new HttpError(400, "The invitation request must come from the application.")
 
   let url: URL
